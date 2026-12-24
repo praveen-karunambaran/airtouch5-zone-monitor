@@ -1,0 +1,11 @@
+# Example only. Create a private ~/.msmtprc in your own account.
+account default
+host smtp.gmail.com
+port 587
+auth on
+tls on
+tls_starttls on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+user sender@example.invalid
+from sender@example.invalid
+passwordeval "cat ~/.config/airtouch5/smtp-password"

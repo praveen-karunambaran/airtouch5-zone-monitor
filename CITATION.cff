@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If using this project for research or teaching, please cite the software."
+title: AirTouch 5 Zone Monitor
+type: software
+authors:
+  - family-names: Karunambaran
+    given-names: Praveen
+version: "0.1.0"
+repository-code: "https://github.com/praveen-karunambaran/airtouch5-zone-monitor"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"

@@ -1,0 +1,9 @@
+# User crontab only. Copy selected lines with crontab -e. Times are server local.
+# Use the default checkout and set server time zone to match config.toml.
+# First create $HOME/.local/share/airtouch5 with mode 700.
+0 1 * * * umask 077 && "$HOME/airtouch5-zone-monitor/bin/airtouch" backup >> "$HOME/.local/share/airtouch5/jobs.log" 2>&1
+0 2 * * * umask 077 && "$HOME/airtouch5-zone-monitor/bin/airtouch" daily >> "$HOME/.local/share/airtouch5/jobs.log" 2>&1
+# Optional jobs. Replace IDs, test privately and enable the corresponding mail settings first.
+# 10 2 * * * umask 077 && "$HOME/airtouch5-zone-monitor/bin/airtouch" mail owner --send >> "$HOME/.local/share/airtouch5/jobs.log" 2>&1
+# 0 3 * * * umask 077 && "$HOME/airtouch5-zone-monitor/bin/airtouch" mail personal --send >> "$HOME/.local/share/airtouch5/jobs.log" 2>&1
+# 15 3 * * 1 umask 077 && "$HOME/airtouch5-zone-monitor/bin/airtouch" weekly --ac 0 --zone 1 >> "$HOME/.local/share/airtouch5/jobs.log" 2>&1

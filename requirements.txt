@@ -1,0 +1,4 @@
+# Pure Python wheels. Install with pip install --require-hashes -r requirements.txt
+pyairtouch==4.0.0 --hash=sha256:a2ca6eb672281819c8d4a55ef02ca0b11aa5c5e89b8196102a5de8d82e3e68df
+ifaddr==0.2.0 --hash=sha256:085e0305cfe6f16ab12d72e2024030f5d52674afad6911bb1eee207177b8a748
+typing_extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8

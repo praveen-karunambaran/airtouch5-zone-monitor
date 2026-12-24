@@ -1,0 +1,17 @@
+[Unit]
+Description=AirTouch 5 local zone monitor
+StartLimitIntervalSec=300
+StartLimitBurst=8
+
+[Service]
+Type=simple
+WorkingDirectory=%h/airtouch5-zone-monitor
+ExecStart=/bin/sh %h/airtouch5-zone-monitor/bin/airtouch run
+Restart=on-failure
+RestartSec=60
+UMask=0077
+NoNewPrivileges=true
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,19 @@
+# Copy to ~/.config/airtouch5/config.toml with mode 600. Never commit the copy.
+timezone = "Australia/Brisbane"
+interval_seconds = 60
+host = ""             # Optional LAN address for directed discovery.
+controller_id = ""    # Copy the ID shown by "status". Keep the quotes.
+data_dir = "~/.local/share/airtouch5"
+
+[mail]
+sender = "sender@example.invalid"
+test_address = "test@example.invalid"
+owner_enabled = false
+owner_address = "owner@example.invalid"  # Receives the complete CSV if enabled.
+
+[routes.personal]
+enabled = false
+ac_id = 0             # Replace both numeric IDs using "status".
+zone_id = 1
+greeting = ""         # Optional first name only.
+recipient = "recipient@example.invalid"
